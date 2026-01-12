@@ -4,11 +4,9 @@
 <summary>Meeting 1</summary>
 
 ## Meeting #1
-- Date: 2025-10-08
+- Date: January 12th 2026
 
-### Agenda
+### Notes
 
 
 </details>
-
-<details>
