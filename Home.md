@@ -4,3 +4,4 @@ Pages for the design document will go here.
 
 ## Main Pages
 - [[Meetings]]
+- [[Design Document]]
