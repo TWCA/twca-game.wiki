@@ -1,5 +1,3 @@
-# Meetings
-
 <details>
 <summary>Meeting #1</summary>
 
