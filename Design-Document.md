@@ -1,0 +1,1 @@
+To make, will probably make in google doc and then add it into here with markdown later just cause I can adjust in docs quicker
