@@ -1,1 +1,14 @@
-January 2nd 2026 2pm UCOMM 2-070
+# Meetings
+
+<details>
+<summary>Meeting 1</summary>
+
+## Meeting #1
+- Date: 2025-10-08
+
+### Agenda
+
+
+</details>
+
+<details>
