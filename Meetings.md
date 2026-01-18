@@ -35,4 +35,20 @@ Use social media aspect for dialogue mostly since it would be more complicated
 
 Collecting items from the forest, combining or using them, skipping time at predefined points
 
+
+Going to check out ink
+
+First half of the conversation for you is the last half for them, interesting two part in time conversations
+
+Have the player leave themselves hints, find at end of game it was you, or go backwards through the game with your dog, could be mechanic for 2nd playthrough as well thatd be fun
+
+Could use the dog for mechanics for the second half of the game, the dog will follow you because it will be best for time
+
+Have current time on main stretch, and can have other parts of time above in the map out of view, and have the player teleport, could have mechanic for changing different states
+
+
+Audio:
+For music in start can be angsty music and loop it, different walking sound effects, ambient sounds will be first priority with sound, music will be afterwards, music when you are nearing finding your dog would be really nice, general wind effects, leaves rustling, annoying notification sounds.
+
+
 </details>
