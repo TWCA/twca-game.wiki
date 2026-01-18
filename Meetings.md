@@ -9,9 +9,11 @@
 2. Brainstormed a few ideas for our game.
 
 </details>
+
 <details>
 <summary>Meeting #1.1</summary>
-# Meeting #1.1
+
+## Meeting #1.1
 - Date: January 18th 2026
 
 ### Notes
