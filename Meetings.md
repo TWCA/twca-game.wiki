@@ -71,6 +71,7 @@
 4. Presentation is under 6 minutes
 5. Don't have to touch specifically on what each inspiration is from
 6. Make "use of social media to progress" point more specific / explicit for grading purposes
+7. Tie in social media better when describing -> Make it very clear the role social media has
 
 #### Ideas
 1. Do we want parallax style, if so can be a later task
@@ -78,6 +79,10 @@
 3. Between puzzle levels can have black fade over to move
 4. Longer walks in starting and ending levels
 5. Make minimap? Different entrances to levels could be cool?
+6. If we are feeling productive time rewinds
+7. Something about combining items, hovering items over one another over the inventory -> this would be a stretch goal
+8. Inventory system -> Hotbar and objects can be dragged to and from -> Separate menu not needed, especially at the start, maybe a later goal
+
 
 
 </details>
