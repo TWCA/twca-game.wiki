@@ -82,7 +82,6 @@
 6. If we are feeling productive time rewinds
 7. Something about combining items, hovering items over one another over the inventory -> this would be a stretch goal
 8. Inventory system -> Hotbar and objects can be dragged to and from -> Separate menu not needed, especially at the start, maybe a later goal
-
-
+9. Describe more what Sammy will do.
 
 </details>
