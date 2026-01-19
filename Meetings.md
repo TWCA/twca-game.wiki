@@ -20,6 +20,7 @@
 1. Met up in person to discuss game design document
 2. Transcript of random discussion pieces/ideas below\
 
+## Inspiration
 90s adventure game world interaction
 Wade through water
 All the puzzles are custom
@@ -50,5 +51,20 @@ Have current time on main stretch, and can have other parts of time above in the
 Audio:
 For music in start can be angsty music and loop it, different walking sound effects, ambient sounds will be first priority with sound, music will be afterwards, music when you are nearing finding your dog would be really nice, general wind effects, leaves rustling, annoying notification sounds.
 
+
+</details>
+
+<details>
+<summary>Meeting #2</summary>
+
+## Meeting #2
+- Date: January 19th 2026
+
+### Notes
+1. Showed Lily (EP) our pitch presentation
+
+### Feedback
+1. Voice acting may be a bit more work than expected, added it into the development risks section
+2. 
 
 </details>
