@@ -20,7 +20,7 @@
 1. Met up in person to discuss game design document
 2. Transcript of random discussion pieces/ideas below\
 
-## Inspiration
+#### Inspiration
 90s adventure game world interaction
 Wade through water
 All the puzzles are custom
