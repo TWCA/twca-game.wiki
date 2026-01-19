@@ -21,35 +21,36 @@
 2. Transcript of random discussion pieces/ideas below\
 
 #### Inspiration
-90s adventure game world interaction
-Wade through water
-All the puzzles are custom
-I need this thing over here, get the thing, adventure for the atari 2600 the one that was originally text based
-Prince of persia
-Maniac mansion 
+- 90s adventure game world interaction
+- Prince of persia
+- Adventure for the atari 2600 the one that was originally text based
+- Maniac mansion 
 
-Do we want short controlled time mechanics and all of a sudden its 8 hours later, do we want short burst time mechanics, need to determine when you can and cant open phone, 
+#### Mechanics Ideas
+- Wade through water
+- All the puzzles are custom
+- I need this thing over here, get the thing, 
+- Use time mechanic to move items around through time
+- Collecting items from the forest
+- Combining or using them, skipping time at predefined points
 
-Use time mechanic to move items around through time
-
-Use social media aspect for dialogue mostly since it would be more complicated
-
-Collecting items from the forest, combining or using them, skipping time at predefined points
-
-
-Going to check out ink
-
-First half of the conversation for you is the last half for them, interesting two part in time conversations
-
-Have the player leave themselves hints, find at end of game it was you, or go backwards through the game with your dog, could be mechanic for 2nd playthrough as well thatd be fun
-
-Could use the dog for mechanics for the second half of the game, the dog will follow you because it will be best for time
-
-Have current time on main stretch, and can have other parts of time above in the map out of view, and have the player teleport, could have mechanic for changing different states
+#### Thoughts
+- Use social media aspect for dialogue mostly since it would be more complicated
+- Do we want short controlled time mechanics and all of a sudden its 8 hours later
+- We want short burst time mechanics, need to determine when you can and cant open phone
+- Going to check out ink
+- First half of the conversation for you is the last half for them, interesting two part in time conversations
+- Have the player leave themselves hints, find at end of game it was you, or go backwards through the game with your dog, could be mechanic for 2nd playthrough as well thatd be fun
+- Could use the dog for mechanics for the second half of the game, the dog will follow you because it will be best for time
+- Have current time on main stretch, and can have other parts of time above in the map out of view, and have the player teleport, could have mechanic for changing different states
 
 
-Audio:
-For music in start can be angsty music and loop it, different walking sound effects, ambient sounds will be first priority with sound, music will be afterwards, music when you are nearing finding your dog would be really nice, general wind effects, leaves rustling, annoying notification sounds.
+#### Audio:
+- For music in start can be angsty music and loop it
+- Different walking sound effects
+- Ambient sounds will be first priority with sound
+- Music will be afterwards, music when you are nearing finding your dog would be really nice
+- General wind effects, leaves rustling, annoying notification sounds
 
 
 </details>
@@ -63,8 +64,20 @@ For music in start can be angsty music and loop it, different walking sound effe
 ### Notes
 1. Showed Lily (EP) our pitch presentation
 
-### Feedback
+#### Feedback
 1. Voice acting may be a bit more work than expected, added it into the development risks section
-2. 
+2. Potential Development Concerns -> Two colour palettes could create extra work -> work around is shaders or depending on design platform can use colour styles (figma)
+3. Elaborate more on the time travel mechanics, try to specify how this will work, could be cool to present stats at the end of the game like you skipped blank total hours etc
+4. Presentation is under 6 minutes
+5. Don't have to touch specifically on what each inspiration is from
+6. Make "use of social media to progress" point more specific / explicit for grading purposes
+
+#### Ideas
+1. Do we want parallax style, if so can be a later task
+2. Is our camera panning with character or full screen
+3. Between puzzle levels can have black fade over to move
+4. Longer walks in starting and ending levels
+5. Make minimap? Different entrances to levels could be cool?
+
 
 </details>
