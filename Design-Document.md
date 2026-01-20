@@ -1,27 +1,20 @@
-<p style="color: red; font-weight: bold">>>>>>  gd2md-html alert:  ERRORs: 0; WARNINGs: 1; ALERTS: 0.</p>
-<ul style="color: red; font-weight: bold"><li>See top comment block for details on ERRORs and WARNINGs. <li>In the converted Markdown or HTML, search for inline alerts that start with >>>>>  gd2md-html alert:  for specific instances that need correction.</ul>
-
-<p style="color: red; font-weight: bold">Links to alert messages:</p>
-<p style="color: red; font-weight: bold">>>>>> PLEASE check and correct alert issues and delete this message and the inline alerts.<hr></p>
-
-
 # GAME DESIGN DOCUMENT
 
 Game Name: A Hike Through Time (working tile) 
 
 Team Name: TWCA (Team Without A Cool Acronym)
 
-Lead Designer: 
+Lead Designer: Leigh Carleton
 
-Co-Lead Designer: 
+Co-Lead Designer: Jacob McCormick
 
 Producer: Wren Durbano 
 
-Artist: 
+Artist: Leigh Carleton
 
 Writer: Noel De Roij
 
-Audio: 
+Audio: Jacob McCormick
 
 Programmers: Wren Durbano, Adam Mehaney, Liam Peng, Nishchay Ranjan
 
