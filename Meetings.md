@@ -94,8 +94,27 @@
 
 ### Notes
 1. Looked at paper prototype
+2. Discussed stuff
+3. Worked on making some 
+
+#### Code Progress
+1. Inventory system code has been started -Adam
+2. Started working on the path network, a little editor where you can drag nodes -Wren
+
+#### Writing
+1. Maybe we could have a collaborative timeline to plan out our levels and key story points
+
+#### Art
+1. Design style guide and plan out level assets and what not
+
+#### Audio
+1. Can do dynamic music
+2. f-mod? spooky
+3. Can have a consistent audio motif, same melody
+
+#### Discussion
+- How will we assign roles? Will assign features once we get a bit more in depth, a branch per major feature
+- We can have a version release build on the GitHub
+- Encouraged to figure out the order of our levels and stuff and how we want out levels to go together
 
 </details>
-
-<details>
-<summary>Meeting #1.1</summary>
