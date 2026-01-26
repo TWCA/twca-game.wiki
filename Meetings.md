@@ -85,3 +85,17 @@
 9. Describe more what Sammy will do.
 
 </details>
+
+<details>
+<summary>Meeting #3</summary>
+
+## Meeting #3
+- Date: January 26th 2026
+
+### Notes
+1. Looked at paper prototype
+
+</details>
+
+<details>
+<summary>Meeting #1.1</summary>
