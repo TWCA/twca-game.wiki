@@ -103,6 +103,8 @@
 
 #### Writing
 1. Maybe we could have a collaborative timeline to plan out our levels and key story points
+2. Could do things like longer time skip so we could do things like growing plants or something
+3. Could play with overgrown weeds and water
 
 #### Art
 1. Design style guide and plan out level assets and what not
@@ -116,5 +118,8 @@
 - How will we assign roles? Will assign features once we get a bit more in depth, a branch per major feature
 - We can have a version release build on the GitHub
 - Encouraged to figure out the order of our levels and stuff and how we want out levels to go together
+- Start a puzzle and puzzle in the middle to finish other puddle
+- Talked about possibility of duping items, a ramp to get up somewhere and you need to dupe the item over and over
+- A room that only opens at night and maybe it has a cool implementation
 
 </details>
