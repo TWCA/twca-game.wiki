@@ -123,3 +123,24 @@
 - A room that only opens at night and maybe it has a cool implementation
 
 </details>
+
+
+<details>
+<summary>Meeting #3.1</summary>
+
+## Meeting #3.1
+- Date: January 29th 2026
+
+### Notes
+1. Discussed game states
+
+#### Discussion
+- Could have puzzles in it's own scene 
+- Divide work up into levels 
+- Dialogue states -> Different points through the dialogue tree, but also are you able to talk or not, what text are you animating, if you hit return it could change animating speed, if we hit it again what happens etc, want someone to have a pause -> Leigh's example: animal crossing text animation is nice
+- How many choices of dialogue -> at most four, if less than 4 than max 2
+- Walking states, standing states, picking up state, 
+- Push mechanic would be difficult to implement with our current planning/methodology for the code
+- 
+
+</details>
