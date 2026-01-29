@@ -141,6 +141,6 @@
 - How many choices of dialogue -> at most four, if less than 4 than max 2
 - Walking states, standing states, picking up state, 
 - Push mechanic would be difficult to implement with our current planning/methodology for the code
-- 
+- Opening menu | pause state
 
 </details>
