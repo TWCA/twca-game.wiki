@@ -144,3 +144,36 @@
 - Opening menu | pause state
 
 </details>
+
+<details>
+<summary>Meeting #4</summary>
+
+## Meeting #3.1
+- Date: February 2nd 2026
+
+### Notes
+1. I (Leigh) was not there
+
+#### Discussion
+this meeting we looked at the design doc, Wren plans to add the levels to it but other than that it should be ready for submission. We also discussed the tech demo (Which will be due/graded at the tech demo party at 5pm friday february 13th) and assigned some of the programming tasks to the programmers
+
+</details>
+
+
+<details>
+<summary>Meeting #4.1</summary>
+
+## Meeting #3.1
+- Date: February 3rd 2026
+
+### Notes
+1. Talked about stuff in class
+
+#### Discussion
+- How close to the woods do we want robins house -> quite close, a fence and maybe like gravel road then forest
+- Engagement spikes talked about
+- First puzzle can be a quick incomplete maze to introduce game mechanics
+- Second puzzle: Bucket puzzle
+- Puzzle #3 
+
+</details>
