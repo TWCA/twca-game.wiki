@@ -163,7 +163,7 @@ this meeting we looked at the design doc, Wren plans to add the levels to it but
 <details>
 <summary>Meeting #4.1</summary>
 
-## Meeting #3.1
+## Meeting #4.1
 - Date: February 3rd 2026
 
 ### Notes
