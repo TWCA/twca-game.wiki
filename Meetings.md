@@ -313,6 +313,5 @@ Audio Fixes (Jacob's takeaways):
 - Next art goal is the cabin's
 - When walking back with Sam it will fade from night to dusk to day
 - Dialogue from Robin talking to Sam on walk back home
-- 
 
 </details>
