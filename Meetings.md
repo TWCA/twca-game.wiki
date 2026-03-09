@@ -177,3 +177,73 @@ this meeting we looked at the design doc, Wren plans to add the levels to it but
 - Puzzle #3 
 
 </details>
+
+<details>
+<summary>Meeting #5</summary>
+
+## Meeting #5
+- Date: February 9th 2026
+
+### Notes
+1. 
+
+#### Discussion
+- 
+
+</details>
+
+<details>
+<summary>Meeting #6</summary>
+
+## Meeting #6
+- Date: February 16th 2026
+
+### Notes
+1. 
+
+#### Discussion
+- 
+
+</details>
+
+<details>
+<summary>Meeting #7</summary>
+
+## Meeting #7
+- Date: February 23rd 2026
+
+### Notes
+1. 
+
+#### Discussion
+- 
+
+</details>
+
+<details>
+<summary>Meeting #8</summary>
+
+## Meeting #8
+- Date: March 2nd 2026
+
+### Notes
+1. 
+
+#### Discussion
+- 
+
+</details>
+
+<details>
+<summary>Meeting #x</summary>
+
+## Meeting #x
+- Date: March 9th 2026
+
+### Notes
+1. Discussed some stuff from vertical slice
+
+#### Discussion
+- meow
+
+</details>
