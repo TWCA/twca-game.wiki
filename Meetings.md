@@ -235,15 +235,84 @@ this meeting we looked at the design doc, Wren plans to add the levels to it but
 </details>
 
 <details>
-<summary>Meeting #x</summary>
+<summary>Meeting #8.1</summary>
 
-## Meeting #x
+## Meeting #8.1
+- Date: March 6th 2026
+
+### Notes
+1. Vertical Slice demo
+
+#### Discussion
+- Presses settings buttons first
+- Master volume doesnt seem to be working he said, didnt realize you have to save it first
+- Tries to break theh path finiding
+- chickadee was a bit too much
+- Picked the no reply option for the fialogies
+- didnt pick up the log when he went to it, time travelled back and forth and then went back to it
+- I noticed that that there was visual bugs when walking, and some of the pieces look like they scaled incorrectly
+- He kept doing the time travel back and forth after the second time he checked the log area
+- He got the log after we gave him a hint "I didn't know I could click stuff"
+- Tried to place log on the river at the bottom
+- there was a glitch where robin went off path to place the log, log also placed on the path instead of below it
+- He ran through notifications pretty quickly
+- "this theme is a little bit, whats the right word for it, i dont know what mood you're trying to evoke, the high violin would maybe eventually get on - my nerves, theres a lot of simple harmonies"
+- he liked the environmental sound effects
+- "clearly the puzzles we need more guidance, you either need to train me at some point earlier, or need to make it more obvious and i had to suddnely use a mouse when i hadnt before"
+- Need to know where to place it, is there anyway to indicate that there is a path under the water, maybe make the character say that "i know there is a path there but im not willing to get my feet wet, maybe if the water level was lower"
+- "If you try to place the log as a bridge, maybe have character say that the river is too wide to cross this as a bridge"
+- He found that he was pushed off the screen, he wanted to trigger it himself when transitioning screens, and maybe be able to go back
+- The walking felt slow when he kept playing, wanted a shift key
+- He wants more control of character and, more vocal and visual feedback
+- he's not clear what happens when he responds and if it has an impact, does it matter or is it just something im doing
+- he wants to know what he doesnt know
+- "so and so will remember this conversation"
+- Doesnt know who he is talking to (header is there just text wasnt added)
+- Felt like coming around the corner it was very 1 dimensional but the one right turn was naviagted well
+- couldnt decide whether to take mark off in programming or course planning
+- I want the sound to be more normalized
+- main menu volume change should apply immediately instead of pressing save
+- Make click to attach item in inventory
+
+Audio Fixes (Jacob's takeaways):
+- less chickadee
+- normalize environmental sounds (I assume this is what he means)
+- Replace owls to more recognizable hooot
+- scrap theme. Kill it with hammers.
+- add rewarding sound for correct item placement
+- add lines to help indicate puzzle placement
+
+</details>
+
+<details>
+<summary>Meeting #9</summary>
+
+## Meeting #9
 - Date: March 9th 2026
 
 ### Notes
 1. Discussed some stuff from vertical slice
+2. Will do a design meeting on Wednesday to discuss level design
 
 #### Discussion
-- meow
+- Put sounds in animation
+- Reduce chickadee to randomize every 3-30 or something like that
+- Make dialogue easier to hear through normalizing the other audios
+- Outline over clickable items
+- Maybe have each character have a different text bubble colour
+- How do we want to implement the main track
+- Make portal animated
+- How do we encourage the player to explore to the right of the river level when you can't see the log (lets see what happens with the future playtests, we could do an automatic pan over to see the right side and then pan back to the character)
+- We can start having people we know playtest stuff
+- Let's make the form soon! we can make the form for people we know to test and then lily can take that form and make a copy on her account to distribute so students feedback to us stays anonymous and then we still get points for participation is how that will work
+- We will have a meeting on Wednesday around 3:30 to plan our levels out!
+- For our settings menu, if we want to use the save button we can take inspiration from overwatches save menu, setting for subtitles on or off, turn off effects (like screen shake, etc)
+- Could do a buttons menu in settings
+- Mobile compatibility is a stretch goal
+- Potentially have a VA for robins mom, leigh would be interested if needed, Noel needs a day or two to finish the writing for ending scene with robins mom
+- Next art goal is the cabin's
+- When walking back with Sam it will fade from night to dusk to day
+- Dialogue from Robin talking to Sam on walk back home
+- 
 
 </details>
